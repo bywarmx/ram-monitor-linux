@@ -1,0 +1,12 @@
+[Unit]
+Description=RAM Monitor and Auto-Cleanup Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/ram_monitor.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
